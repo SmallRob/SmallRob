@@ -34,22 +34,22 @@
  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
   <text x="64" y="132" font-size="68" font-weight="800" letter-spacing="0.5" fill="#ffffff">SmallRob</text>
   <rect x="66" y="152" width="92" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="64" y="200" font-size="25" font-weight="500" fill="#d3dcf5">何秀奇  ·  DevOps / 平台工程 / 全栈开发</text>
-  <text x="64" y="240" font-size="18" fill="#8b96bb">Build things. Break things. Fix things. Repeat.</text>
+  <text x="64" y="200" font-size="25" font-weight="500" fill="#d3dcf5">何秀奇  ·  高级系统运维开发 / DevOps 工程师</text>
+  <text x="64" y="240" font-size="18" fill="#8b96bb">Build things. Automate everything. Keep production reliable.</text>
  </g>
 
  <g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600">
   <rect x="852" y="84" width="288" height="38" rx="19" fill="#7c3aed" fill-opacity="0.16" stroke="#8b5cf6" stroke-opacity="0.55"/>
   <circle cx="876" cy="103" r="4" fill="#a78bfa"/>
-  <text x="892" y="108" fill="#e6edff">Industrial &amp; Desktop</text>
+  <text x="892" y="108" fill="#e6edff">Cloud-Native &amp; Kubernetes</text>
 
   <rect x="852" y="131" width="288" height="38" rx="19" fill="#06b6d4" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.5"/>
   <circle cx="876" cy="150" r="4" fill="#22d3ee"/>
-  <text x="892" y="155" fill="#e6edff">Platform &amp; Operations</text>
+  <text x="892" y="155" fill="#e6edff">DevOps &amp; SQL Quality</text>
 
   <rect x="852" y="178" width="288" height="38" rx="19" fill="#ec4899" fill-opacity="0.14" stroke="#f472b6" stroke-opacity="0.5"/>
   <circle cx="876" cy="197" r="4" fill="#f472b6"/>
-  <text x="892" y="202" fill="#e6edff">Steam Ecosystem &amp; Tools</text>
+  <text x="892" y="202" fill="#e6edff">Python · Go · AIOps Tooling</text>
  </g>
 </g>
 
