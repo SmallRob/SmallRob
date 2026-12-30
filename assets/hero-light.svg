@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="SmallRob — 何秀奇 · INFJ DevOps / Platform Engineer. I build reliable platforms, and the tools that keep them running.">
+<title>SmallRob — 何秀奇 · INFJ DevOps / Platform Engineer</title>
+<defs>
+  <pattern id="l-dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1" fill="#64748b" opacity="0.17"/></pattern>
+  <pattern id="l-scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#0f172a" opacity="0.015"/></pattern>
+  <radialGradient id="l-glow" cx="28%" cy="42%" r="42%"><stop offset="0" stop-color="#0d9488" stop-opacity="0.07"/><stop offset="1" stop-color="#0d9488" stop-opacity="0"/></radialGradient>
+  <radialGradient id="l-glow-v" cx="88%" cy="22%" r="36%"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.08"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <linearGradient id="l-border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d9488" stop-opacity="0.45"/><stop offset="0.5" stop-color="#0284c7" stop-opacity="0.25"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0.45"/></linearGradient>
+  <filter id="l-spark" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="near"/>
+    <feFlood flood-color="#0d9488" flood-opacity="0.45"/><feComposite in2="near" operator="in" result="a"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="22" result="far"/>
+    <feFlood flood-color="#7c3aed" flood-opacity="0.25"/><feComposite in2="far" operator="in" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="a"/></feMerge>
+  </filter>
+  <clipPath id="l-frame"><rect width="1200" height="640" rx="14"/></clipPath>
+  <clipPath id="l-glitch"><rect x="400" y="200" width="250" height="0">
+    <animate attributeName="y" values="192;246;218;192" keyTimes="0;0.84;0.91;1" calcMode="discrete" dur="4.4s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="0;13;9;0" keyTimes="0;0.84;0.91;1" calcMode="discrete" dur="4.4s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <clipPath id="l-term"><rect x="760" y="158" width="396" height="0">
+    <animate attributeName="height" values="0;0;345;345;0" keyTimes="0;0.06;0.72;0.94;1" dur="9s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <clipPath id="l-marquee"><rect x="0" y="576" width="1200" height="48"/></clipPath>
+</defs>
+
+<g clip-path="url(#l-frame)" font-family="SF Mono, JetBrains Mono, Fira Code, Menlo, Consolas, monospace">
+  <rect width="1200" height="640" fill="#f6f8fc"/>
+  <rect width="1200" height="640" fill="url(#l-dots)"/>
+  <rect width="1200" height="640" fill="url(#l-glow)"/>
+  <rect width="1200" height="640" fill="url(#l-glow-v)"/>
+
+  <!-- Top command bar -->
+  <polyline points="48,37 57,43.5 48,50" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="50" font-size="15" font-weight="600" fill="#0f172a">smallrob.dev</text>
+  <rect x="184" y="35" width="9" height="18" fill="#0d9488"><animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
+  <text x="1152" y="49" text-anchor="end" font-size="12.5" fill="#64748b">[github] [profile] [stats] [contact]</text>
+  <rect x="0" y="76" width="1200" height="1" fill="#d8e0ec"/>
+
+  <!-- Status line with pulse -->
+  <circle cx="54" cy="126" r="5" fill="#0d9488"/>
+  <circle cx="54" cy="126" r="5" fill="#0d9488"><animate attributeName="r" values="5;14" dur="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="1.5s" repeatCount="indefinite"/></circle>
+  <text x="72" y="131" font-size="14" font-weight="700" fill="#0f766e">online</text>
+  <text x="140" y="131" font-size="12.5" fill="#475569">// INFJ · DevOps / Platform Engineer // Shanghai // Go + Python + C# + K8s</text>
+
+  <!-- Neon headline -->
+  <g font-family="Inter, SF Pro Display, Segoe UI, Arial, sans-serif" font-weight="800" font-size="112" letter-spacing="-2">
+    <text x="46" y="280" textLength="360" lengthAdjust="spacingAndGlyphs" fill="#0f172a">SMALL</text>
+    <text x="414" y="280" textLength="210" lengthAdjust="spacingAndGlyphs" fill="#0d9488" filter="url(#l-spark)" opacity="0.85">
+      <animate attributeName="opacity" values="0.8;1;0.7;1;0.9;1" keyTimes="0;0.22;0.24;0.68;0.7;1" dur="7s" repeatCount="indefinite"/>
+    </text>
+    <text x="414" y="280" textLength="210" lengthAdjust="spacingAndGlyphs" fill="#0d9488">ROB</text>
+  </g>
+  <g clip-path="url(#l-glitch)" font-family="Inter, SF Pro Display, Segoe UI, Arial, sans-serif" font-weight="800" font-size="112" letter-spacing="-2">
+    <text x="408" y="280" textLength="210" lengthAdjust="spacingAndGlyphs" fill="#0284c7" opacity="0.85">ROB</text>
+  </g>
+
+  <!-- Tagline -->
+  <text x="48" y="342" font-family="Inter, SF Pro Display, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#0f766e">Hi, I'm SmallRob (何秀奇).</text>
+  <text x="48" y="378" font-family="Inter, SF Pro Display, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" fill="#1e293b">I build reliable platforms, and the tools</text>
+  <text x="48" y="408" font-family="Inter, SF Pro Display, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" fill="#1e293b">that keep them running.</text>
+
+  <!-- INFJ personality card -->
+  <rect x="48" y="444" width="668" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="64" y="461" width="78" height="32" rx="6" fill="#0d9488" fill-opacity="0.12" stroke="#0d9488" stroke-opacity="0.5"/>
+  <text x="103" y="482" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">INFJ</text>
+  <text x="158" y="474" font-family="Inter, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#0f172a">Advocate · 系统性思维 · 长期主义 · 低调务实</text>
+  <text x="158" y="498" font-size="12" fill="#64748b">Powered by AI, caffeine, and uptime alerts.</text>
+
+  <!-- Terminal window -->
+  <rect x="760" y="126" width="396" height="424" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <path d="M760 136a10 10 0 0 1 10-10h376a10 10 0 0 1 10 10v22H760z" fill="#eef2f7"/>
+  <rect x="760" y="157" width="396" height="1" fill="#cbd5e1"/>
+  <circle cx="780" cy="142" r="4.5" fill="#ef6b6b"/><circle cx="797" cy="142" r="4.5" fill="#f2c94c"/><circle cx="814" cy="142" r="4.5" fill="#4ece8c"/>
+  <text x="958" y="146" text-anchor="middle" font-size="11.5" fill="#64748b">rob@smallrob: ~</text>
+  <g clip-path="url(#l-term)" font-size="12">
+    <text x="780" y="190" fill="#0f766e">$ whoami</text>
+    <text x="780" y="214" fill="#0f172a">SmallRob · 何秀奇 — DevOps / Platform</text>
+    <text x="780" y="242" fill="#0f766e">$ cat mission.txt</text>
+    <text x="780" y="266" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#334155">把重复劳动做成工具，</text>
+    <text x="780" y="290" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#334155">把工具沉淀为平台能力。</text>
+    <text x="780" y="318" fill="#0f766e">$ ls ~/projects</text>
+    <text x="780" y="342" fill="#0284c7">dbx-sql-review   dbx-sonar-quality</text>
+    <text x="780" y="366" fill="#0284c7">dbx-plugin-flink-studio</text>
+    <text x="780" y="390" fill="#0284c7">PLC-CommunTools  Taurus-CSSkinUI</text>
+    <text x="780" y="420" fill="#0f766e">$ cat ~/.profile</text>
+    <text x="780" y="444" fill="#334155">MBTI: INFJ | Focus: reliability</text>
+    <text x="780" y="480" fill="#0f766e">$</text>
+  </g>
+  <rect x="793" y="469" width="8" height="15" fill="#0d9488"><animate attributeName="opacity" values="1;0" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/></rect>
+
+  <!-- Scrolling tech ticker -->
+  <rect x="0" y="576" width="1200" height="48" fill="#0f172a"/>
+  <g clip-path="url(#l-marquee)" font-family="SF Mono, JetBrains Mono, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#a3ff3c">
+    <g>
+      <text x="0" y="606" textLength="1200" lengthAdjust="spacing">GO  +  PYTHON  +  C#  +  KUBERNETES  +  HELM  +  DOCKER  +  CI/CD  +  AIOPS  +  LINUX  +  NGINX  +  MYSQL  +  SONARQUBE  +  PLC  +  MCP  +  </text>
+      <text x="1200" y="606" textLength="1200" lengthAdjust="spacing">GO  +  PYTHON  +  C#  +  KUBERNETES  +  HELM  +  DOCKER  +  CI/CD  +  AIOPS  +  LINUX  +  NGINX  +  MYSQL  +  SONARQUBE  +  PLC  +  MCP  +  </text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="26s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <rect width="1200" height="640" fill="url(#l-scan)"/>
+</g>
+<rect x="1" y="1" width="1198" height="638" rx="13" fill="none" stroke="url(#l-border)" stroke-width="1.5"/>
+</svg>

@@ -1,8 +1,11 @@
+<a href="https://github.com/SmallRob">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img src="assets/hero.svg" width="100%" alt="SmallRob — 何秀奇 · INFJ DevOps / Platform Engineer. I build reliable platforms, and the tools that keep them running.">
+  </picture>
+</a>
+
 <div align="center">
-
-<img src="assets/banner.svg" alt="SmallRob banner" width="100%">
-
-[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=Build+things.+Automate+everything.;Senior+DevOps+%26+Platform+Engineer;Cloud-Native+%26+AI+Infrastructure)](https://github.com/DenverCoder1/readme-typing-svg)
 
 [![Followers](https://img.shields.io/github/followers/SmallRob?style=for-the-badge&logo=github&color=7c3aed&logoColor=white)](https://github.com/SmallRob?tab=followers) [![Total Stars](https://img.shields.io/github/stars/SmallRob?style=for-the-badge&logo=github&color=0ea5e9&logoColor=white)](https://github.com/SmallRob?tab=repositories) [![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSmallRob&query=public_repos&label=Public%20repos&style=for-the-badge&logo=github&color=06b6d4&logoColor=white)](https://github.com/SmallRob?tab=repositories)
 
@@ -13,6 +16,8 @@
 </div>
 
 ## About
+
+> **MBTI · INFJ (Advocate)** — 系统性思维 · 长期主义 · 低调务实 · Powered by AI, caffeine, and uptime alerts.
 
 高级系统运维开发 / DevOps 工程师。专注金融级私有化交付、云原生平台运维与运维工具链自研，偏好把重复劳动做成工具，把工具沉淀为可复用的平台能力。
 
