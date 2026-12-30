@@ -30,6 +30,8 @@
 
 ## Tech Stack
 
+<img src="assets/divider.svg" alt="" width="100%" height="8">
+
 <div align="center">
 
 **Languages**
@@ -44,11 +46,11 @@
 
 [![DevOps and Data](https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,jenkins,githubactions,prometheus,grafana,mysql,postgresql,redis,elasticsearch)](https://skillicons.dev)
 
-<img src="assets/divider.svg" alt="" width="100%" height="8">
-
 </div>
 
 ## Stats
+
+<img src="assets/divider.svg" alt="" width="100%" height="8">
 
 <div align="center">
 
@@ -56,7 +58,7 @@
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SmallRob&theme=tokyonight" alt="Profile summary" width="100%">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SmallRob&theme=tokyonight" alt="GitHub stats" width="32%"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SmallRob&theme=tokyonight" alt="Top languages by commit" width="32%"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SmallRob&theme=tokyonight&utcOffset=8" alt="Commits by hour" width="32%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SmallRob&theme=tokyonight" alt="GitHub stats" width="32%">&nbsp;&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SmallRob&theme=tokyonight" alt="Top languages by commit" width="32%">&nbsp;&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SmallRob&theme=tokyonight&utcOffset=8" alt="Commits by hour" width="32%">
 
 </div>
 
