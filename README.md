@@ -11,7 +11,10 @@
 
 <img src="assets/divider.svg" alt="" width="100%" height="8">
 
-<img src="assets/pinned.svg" alt="Pinned and featured repositories" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/pinned-light.svg">
+  <img src="assets/pinned.svg" alt="Featured and curated repositories" width="100%">
+</picture>
 
 </div>
 
@@ -54,11 +57,31 @@
 
 <div align="center">
 
-<img src="assets/contrib-heatmap.svg" alt="Contribution heatmap" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-overview-light.svg">
+  <img src="assets/activity-overview.svg" alt="Activity overview — commits, active days, longest streak, monthly contribution trend" width="100%">
+</picture>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SmallRob&theme=tokyonight" alt="Profile summary" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib-heatmap-light.svg">
+  <img src="assets/contrib-heatmap.svg" alt="Contribution heatmap" width="100%">
+</picture>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SmallRob&theme=tokyonight" alt="GitHub stats" width="32%">&nbsp;&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SmallRob&theme=tokyonight" alt="Top languages by commit" width="32%">&nbsp;&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SmallRob&theme=tokyonight&utcOffset=8" alt="Commits by hour" width="32%">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SmallRob&theme=default">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SmallRob&theme=tokyonight" alt="Profile summary" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SmallRob&theme=default">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SmallRob&theme=tokyonight" alt="GitHub stats" width="32%">
+</picture>&nbsp;&nbsp;<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SmallRob&theme=default">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SmallRob&theme=tokyonight" alt="Top languages by commit" width="32%">
+</picture>&nbsp;&nbsp;<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SmallRob&theme=default&utcOffset=8">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SmallRob&theme=tokyonight&utcOffset=8" alt="Commits by hour" width="32%">
+</picture>
 
 </div>
 

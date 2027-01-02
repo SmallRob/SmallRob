@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 786 168" width="786" height="168">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12172b"/><stop offset="1" stop-color="#1b1233"/></linearGradient></defs>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1024"/><stop offset="0.5" stop-color="#141a35"/><stop offset="1" stop-color="#1d1133"/></linearGradient></defs>
 <rect width="786" height="168" rx="12" fill="url(#bg)"/>
-<g font-family="Segoe UI, sans-serif" font-size="12" fill="#c7d0e8">
-<text x="16" y="20" font-size="13" font-weight="700" fill="#fff">1493 contributions in the last year</text></g>
+<rect x="16" y="7" width="3" height="15" rx="1.5" fill="#10b981"/>
+<text x="26" y="20" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#fff">1,493 contributions in the last year</text>
+<text x="770" y="20" text-anchor="end" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#7e89ad">2025-12-21 → 2026-12-26 · 371 天</text>
 <text x="4" y="54" font-family="Segoe UI, sans-serif" font-size="10" fill="#7e89ad">Mon</text>
 <text x="4" y="82" font-family="Segoe UI, sans-serif" font-size="10" fill="#7e89ad">Wed</text>
 <text x="4" y="110" font-family="Segoe UI, sans-serif" font-size="10" fill="#7e89ad">Fri</text>

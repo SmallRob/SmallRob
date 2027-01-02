@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 250" width="1140" height="250" role="img" aria-label="GitHub activity overview: commits, active days, streak and monthly contribution trend">
+  <title>ACTIVITY OVERVIEW — SmallRob</title>
+  <defs>
+    <linearGradient id="aobg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1024"/><stop offset="0.5" stop-color="#141a35"/><stop offset="1" stop-color="#1d1133"/>
+    </linearGradient>
+    <linearGradient id="aoa" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b6ff3b"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="aobar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="aopeak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b6ff3b"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1140" height="250" rx="14" fill="url(#aobg)"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="3" height="18" rx="1.5" fill="url(#aoa)"/>
+  <text x="38" y="31" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.4" fill="#e9eefb">ACTIVITY OVERVIEW</text>
+  <text x="1116" y="31" text-anchor="end" font-family="SF Mono,Consolas,monospace" font-size="11" fill="#8d99bd">LAST 12 MONTHS · 2025-12 → 2026-12</text>
+  <rect x="24" y="44" width="1092" height="1" fill="#ffffff" fill-opacity="0.07"/>
+
+  <!-- KPI: total commits -->
+  <g>
+    <rect x="24" y="60" width="246" height="76" rx="10" fill="#151b33" stroke="#ffffff" stroke-opacity="0.07"/>
+    <text x="40" y="84" font-family="SF Mono,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#7e89ad">TOTAL COMMITS</text>
+    <text x="40" y="112" font-family="SF Mono,Consolas,monospace" font-size="24" font-weight="700" fill="#22d3ee">1,493</text>
+    <text x="40" y="128" font-family="Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="10.5" fill="#8d99bd">近 12 个月累计提交</text>
+  </g>
+
+  <!-- KPI: active days -->
+  <g>
+    <rect x="282" y="60" width="246" height="76" rx="10" fill="#151b33" stroke="#ffffff" stroke-opacity="0.07"/>
+    <text x="298" y="84" font-family="SF Mono,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#7e89ad">ACTIVE DAYS</text>
+    <text x="298" y="112" font-family="SF Mono,Consolas,monospace" font-size="24" font-weight="700" fill="#38bdf8">247 / 371</text>
+    <text x="298" y="128" font-family="Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="10.5" fill="#8d99bd">66.6% 的天数有提交</text>
+  </g>
+
+  <!-- KPI: longest streak -->
+  <g>
+    <rect x="24" y="148" width="246" height="76" rx="10" fill="#151b33" stroke="#ffffff" stroke-opacity="0.07"/>
+    <text x="40" y="172" font-family="SF Mono,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#7e89ad">LONGEST STREAK</text>
+    <text x="40" y="200" font-family="Inter,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#a78bfa">30 天</text>
+    <text x="40" y="216" font-family="Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="10.5" fill="#8d99bd">连续贡献纪录 · 至 11-30</text>
+  </g>
+
+  <!-- KPI: weekend share -->
+  <g>
+    <rect x="282" y="148" width="246" height="76" rx="10" fill="#151b33" stroke="#ffffff" stroke-opacity="0.07"/>
+    <text x="298" y="172" font-family="SF Mono,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#7e89ad">WEEKEND SHARE</text>
+    <text x="298" y="200" font-family="SF Mono,Consolas,monospace" font-size="24" font-weight="700" fill="#fbbf24">36.0%</text>
+    <text x="298" y="216" font-family="Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" font-size="10.5" fill="#8d99bd">提交集中在周末</text>
+  </g>
+
+  <!-- Monthly contribution chart -->
+  <g>
+    <text x="560" y="76" font-family="SF Mono,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#7e89ad">MONTHLY CONTRIBUTIONS</text>
+    <rect x="560" y="137" width="556" height="1" fill="#ffffff" fill-opacity="0.06"/>
+    <rect x="560" y="175" width="556" height="1" fill="#ffffff" fill-opacity="0.06"/>
+    <rect x="560" y="211" width="556" height="1" fill="#ffffff" fill-opacity="0.14"/>
+
+    <rect x="568.4" y="195" width="26" height="17" rx="3" fill="url(#aobar)"/>
+    <rect x="611.2" y="192.2" width="26" height="19.8" rx="3" fill="url(#aobar)"/>
+    <rect x="653.9" y="194.3" width="26" height="17.7" rx="3" fill="url(#aobar)"/>
+    <rect x="696.7" y="190.5" width="26" height="21.5" rx="3" fill="url(#aobar)"/>
+    <rect x="739.5" y="179.5" width="26" height="32.5" rx="3" fill="url(#aobar)"/>
+    <rect x="782.2" y="189.1" width="26" height="22.9" rx="3" fill="url(#aobar)"/>
+    <rect x="825" y="194.5" width="26" height="17.5" rx="3" fill="url(#aobar)"/>
+    <rect x="867.8" y="207.5" width="26" height="4.5" rx="2" fill="url(#aobar)"/>
+    <rect x="910.5" y="186.5" width="26" height="25.5" rx="3" fill="url(#aobar)"/>
+    <rect x="953.3" y="206.8" width="26" height="5.2" rx="2" fill="url(#aobar)"/>
+    <rect x="996.1" y="172.8" width="26" height="39.2" rx="3" fill="url(#aobar)"/>
+    <rect x="1038.8" y="112" width="26" height="100" rx="3" fill="url(#aopeak)"/>
+    <rect x="1081.6" y="183" width="26" height="29" rx="3" fill="url(#aobar)"/>
+    <circle cx="1051.8" cy="112" r="4.5" fill="none" stroke="#b6ff3b" stroke-width="1.5"/>
+
+    <text x="1032" y="102" text-anchor="end" font-family="SF Mono,Consolas,monospace" font-size="10.5" font-weight="600" fill="#b6ff3b">PEAK 2026-11 · 424</text>
+
+    <text x="581.4" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">25/12</text>
+    <text x="624.2" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/01</text>
+    <text x="666.9" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/02</text>
+    <text x="709.7" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/03</text>
+    <text x="752.5" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/04</text>
+    <text x="795.2" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/05</text>
+    <text x="838" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/06</text>
+    <text x="880.8" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/07</text>
+    <text x="923.5" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/08</text>
+    <text x="966.3" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/09</text>
+    <text x="1009.1" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/10</text>
+    <text x="1051.8" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/11</text>
+    <text x="1094.6" y="228" text-anchor="middle" font-family="SF Mono,Consolas,monospace" font-size="9.5" fill="#7e89ad">26/12</text>
+  </g>
+</svg>
